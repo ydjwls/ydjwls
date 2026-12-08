@@ -1,19 +1,24 @@
-## 안녕하세요 성장하는 개발자 양어진입니다👋
-[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fydjwls)](https://hits.seeyoufarm.com)
-<!--
-**ydjwls/ydjwls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Eojin Yang 👋
 
-Here are some ideas to get you started:
+Undergraduate in Software Convergence at Sookmyung Women's University (graduating Feb 2027).
+I'm interested in **multimodal learning**, **vision-language models**, and **vision-language-action models** —
+especially making VLMs efficient enough to run in the real world.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔬 Research & Projects
 
-[![github stats](https://github-readme-stats.vercel.app/api?username=ydjwls&show_icons=true&hide_border=true)](https://github.com/ydjwls)
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ydjwls)](https://github.com/anuraghazra/github-readme-stats)
+- **Parameter-Efficient Mixture of LoRA Experts for Industrial Safety VLMs** (Ongoing, 2026.09–)
+  Domain-specific LoRA experts on a frozen Qwen2.5-VL-7B, routed by a lightweight gate (~0.01% of parameters).
+
+- **On-Device VLMs for Drones** — Aero Robotics Innovation (2026.07–08)
+  Benchmarked Qwen2-VL, Florence-2, VILA1.5-3B, and more on NVIDIA Jetson Orin NX.
+
+- **Reproducing and Extending D³ for Deepfake Detection** (2026.01–02)
+  Reproduced the D³ baseline with CLIP ViT-L/14 and compared it against a token-level mixing variant.
+
+## 🛠 Skills
+
+Python · PyTorch · Hugging Face · LoRA · llama.cpp · NVIDIA Jetson · Docker · FastAPI
+
+## 📫 Contact
+
+[djwls2214496@sookmyung.ac.kr]
